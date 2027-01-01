@@ -5,4 +5,4 @@
 
 cacheUrl: https://manawarder.github.io/notaboutthemusic/cache.json
 sources:
-  - href: http://www.fisg.it/feed/
+  - href: https://feedfilter.link/feed?url=https%3A%2F%2Fwww.fisg.it%2Ffeed%2F&filter=curling&field=any&mode=include
