@@ -6,6 +6,3 @@
 cacheUrl: https://manawarder.github.io/notaboutthemusic/cache.json
 sources:
   - href: http://www.fisg.it/feed/
-  - href: https://css-tricks.com/feed/
-  - href: https://www.smashingmagazine.com/feed/
-  - href: https://www.freecodecamp.org/news/rss/
